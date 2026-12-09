@@ -10,33 +10,206 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AccountingIndexRouteImport } from './routes/accounting.index'
+import { Route as AccountingAddonsRouteImport } from './routes/accounting.addons'
+import { Route as AccountingReportsRouteImport } from './routes/accounting.reports'
+import { Route as AccountingStructureRouteImport } from './routes/accounting.structure'
+import { Route as AccountingTaxRouteImport } from './routes/accounting.tax'
+import { Route as AccountingTransactionsRouteImport } from './routes/accounting.transactions'
+import { Route as AdminIndexRouteImport } from './routes/admin.index'
+import { Route as AdminPackagesRouteImport } from './routes/admin.packages'
+import { Route as ErpIndexRouteImport } from './routes/erp.index'
+import { Route as ErpHrRouteImport } from './routes/erp.hr'
+import { Route as ErpInventoryRouteImport } from './routes/erp.inventory'
+import { Route as ErpPurchasingRouteImport } from './routes/erp.purchasing'
+import { Route as ErpSalesRouteImport } from './routes/erp.sales'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AccountingIndexRoute = AccountingIndexRouteImport.update({
+  id: '/accounting/',
+  path: '/accounting/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccountingAddonsRoute = AccountingAddonsRouteImport.update({
+  id: '/accounting/addons',
+  path: '/accounting/addons',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccountingReportsRoute = AccountingReportsRouteImport.update({
+  id: '/accounting/reports',
+  path: '/accounting/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccountingStructureRoute = AccountingStructureRouteImport.update({
+  id: '/accounting/structure',
+  path: '/accounting/structure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccountingTaxRoute = AccountingTaxRouteImport.update({
+  id: '/accounting/tax',
+  path: '/accounting/tax',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccountingTransactionsRoute = AccountingTransactionsRouteImport.update({
+  id: '/accounting/transactions',
+  path: '/accounting/transactions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/admin/',
+  path: '/admin/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPackagesRoute = AdminPackagesRouteImport.update({
+  id: '/admin/packages',
+  path: '/admin/packages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErpIndexRoute = ErpIndexRouteImport.update({
+  id: '/erp/',
+  path: '/erp/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErpHrRoute = ErpHrRouteImport.update({
+  id: '/erp/hr',
+  path: '/erp/hr',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErpInventoryRoute = ErpInventoryRouteImport.update({
+  id: '/erp/inventory',
+  path: '/erp/inventory',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErpPurchasingRoute = ErpPurchasingRouteImport.update({
+  id: '/erp/purchasing',
+  path: '/erp/purchasing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErpSalesRoute = ErpSalesRouteImport.update({
+  id: '/erp/sales',
+  path: '/erp/sales',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/accounting/addons': typeof AccountingAddonsRoute
+  '/accounting/reports': typeof AccountingReportsRoute
+  '/accounting/structure': typeof AccountingStructureRoute
+  '/accounting/tax': typeof AccountingTaxRoute
+  '/accounting/transactions': typeof AccountingTransactionsRoute
+  '/admin/packages': typeof AdminPackagesRoute
+  '/erp/hr': typeof ErpHrRoute
+  '/erp/inventory': typeof ErpInventoryRoute
+  '/erp/purchasing': typeof ErpPurchasingRoute
+  '/erp/sales': typeof ErpSalesRoute
+  '/accounting/': typeof AccountingIndexRoute
+  '/admin/': typeof AdminIndexRoute
+  '/erp/': typeof ErpIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/accounting/addons': typeof AccountingAddonsRoute
+  '/accounting/reports': typeof AccountingReportsRoute
+  '/accounting/structure': typeof AccountingStructureRoute
+  '/accounting/tax': typeof AccountingTaxRoute
+  '/accounting/transactions': typeof AccountingTransactionsRoute
+  '/admin/packages': typeof AdminPackagesRoute
+  '/erp/hr': typeof ErpHrRoute
+  '/erp/inventory': typeof ErpInventoryRoute
+  '/erp/purchasing': typeof ErpPurchasingRoute
+  '/erp/sales': typeof ErpSalesRoute
+  '/accounting': typeof AccountingIndexRoute
+  '/admin': typeof AdminIndexRoute
+  '/erp': typeof ErpIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/accounting/addons': typeof AccountingAddonsRoute
+  '/accounting/reports': typeof AccountingReportsRoute
+  '/accounting/structure': typeof AccountingStructureRoute
+  '/accounting/tax': typeof AccountingTaxRoute
+  '/accounting/transactions': typeof AccountingTransactionsRoute
+  '/admin/packages': typeof AdminPackagesRoute
+  '/erp/hr': typeof ErpHrRoute
+  '/erp/inventory': typeof ErpInventoryRoute
+  '/erp/purchasing': typeof ErpPurchasingRoute
+  '/erp/sales': typeof ErpSalesRoute
+  '/accounting/': typeof AccountingIndexRoute
+  '/admin/': typeof AdminIndexRoute
+  '/erp/': typeof ErpIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/accounting/addons'
+    | '/accounting/reports'
+    | '/accounting/structure'
+    | '/accounting/tax'
+    | '/accounting/transactions'
+    | '/admin/packages'
+    | '/erp/hr'
+    | '/erp/inventory'
+    | '/erp/purchasing'
+    | '/erp/sales'
+    | '/accounting/'
+    | '/admin/'
+    | '/erp/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/accounting/addons'
+    | '/accounting/reports'
+    | '/accounting/structure'
+    | '/accounting/tax'
+    | '/accounting/transactions'
+    | '/admin/packages'
+    | '/erp/hr'
+    | '/erp/inventory'
+    | '/erp/purchasing'
+    | '/erp/sales'
+    | '/accounting'
+    | '/admin'
+    | '/erp'
+  id:
+    | '__root__'
+    | '/'
+    | '/accounting/addons'
+    | '/accounting/reports'
+    | '/accounting/structure'
+    | '/accounting/tax'
+    | '/accounting/transactions'
+    | '/admin/packages'
+    | '/erp/hr'
+    | '/erp/inventory'
+    | '/erp/purchasing'
+    | '/erp/sales'
+    | '/accounting/'
+    | '/admin/'
+    | '/erp/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AccountingAddonsRoute: typeof AccountingAddonsRoute
+  AccountingReportsRoute: typeof AccountingReportsRoute
+  AccountingStructureRoute: typeof AccountingStructureRoute
+  AccountingTaxRoute: typeof AccountingTaxRoute
+  AccountingTransactionsRoute: typeof AccountingTransactionsRoute
+  AdminPackagesRoute: typeof AdminPackagesRoute
+  ErpHrRoute: typeof ErpHrRoute
+  ErpInventoryRoute: typeof ErpInventoryRoute
+  ErpPurchasingRoute: typeof ErpPurchasingRoute
+  ErpSalesRoute: typeof ErpSalesRoute
+  AccountingIndexRoute: typeof AccountingIndexRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  ErpIndexRoute: typeof ErpIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +221,115 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/accounting/': {
+      id: '/accounting/'
+      path: '/accounting'
+      fullPath: '/accounting/'
+      preLoaderRoute: typeof AccountingIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accounting/addons': {
+      id: '/accounting/addons'
+      path: '/accounting/addons'
+      fullPath: '/accounting/addons'
+      preLoaderRoute: typeof AccountingAddonsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accounting/reports': {
+      id: '/accounting/reports'
+      path: '/accounting/reports'
+      fullPath: '/accounting/reports'
+      preLoaderRoute: typeof AccountingReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accounting/structure': {
+      id: '/accounting/structure'
+      path: '/accounting/structure'
+      fullPath: '/accounting/structure'
+      preLoaderRoute: typeof AccountingStructureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accounting/tax': {
+      id: '/accounting/tax'
+      path: '/accounting/tax'
+      fullPath: '/accounting/tax'
+      preLoaderRoute: typeof AccountingTaxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accounting/transactions': {
+      id: '/accounting/transactions'
+      path: '/accounting/transactions'
+      fullPath: '/accounting/transactions'
+      preLoaderRoute: typeof AccountingTransactionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/admin'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/packages': {
+      id: '/admin/packages'
+      path: '/admin/packages'
+      fullPath: '/admin/packages'
+      preLoaderRoute: typeof AdminPackagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/erp/': {
+      id: '/erp/'
+      path: '/erp'
+      fullPath: '/erp/'
+      preLoaderRoute: typeof ErpIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/erp/hr': {
+      id: '/erp/hr'
+      path: '/erp/hr'
+      fullPath: '/erp/hr'
+      preLoaderRoute: typeof ErpHrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/erp/inventory': {
+      id: '/erp/inventory'
+      path: '/erp/inventory'
+      fullPath: '/erp/inventory'
+      preLoaderRoute: typeof ErpInventoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/erp/purchasing': {
+      id: '/erp/purchasing'
+      path: '/erp/purchasing'
+      fullPath: '/erp/purchasing'
+      preLoaderRoute: typeof ErpPurchasingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/erp/sales': {
+      id: '/erp/sales'
+      path: '/erp/sales'
+      fullPath: '/erp/sales'
+      preLoaderRoute: typeof ErpSalesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AccountingAddonsRoute: AccountingAddonsRoute,
+  AccountingReportsRoute: AccountingReportsRoute,
+  AccountingStructureRoute: AccountingStructureRoute,
+  AccountingTaxRoute: AccountingTaxRoute,
+  AccountingTransactionsRoute: AccountingTransactionsRoute,
+  AdminPackagesRoute: AdminPackagesRoute,
+  ErpHrRoute: ErpHrRoute,
+  ErpInventoryRoute: ErpInventoryRoute,
+  ErpPurchasingRoute: ErpPurchasingRoute,
+  ErpSalesRoute: ErpSalesRoute,
+  AccountingIndexRoute: AccountingIndexRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  ErpIndexRoute: ErpIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
